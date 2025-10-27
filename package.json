@@ -48,9 +48,9 @@
     "metro": "~0.80.8",
     "metro-resolver": "~0.80.8"
   },
-  "name": "gloriacareers",
+  "name": "GloriaCareers",
   "version": "1.0.0",
   "private": true,
-  "scheme": "gloriacareers",
+  "scheme": "GloriaCareers",
   "main": "expo-router/entry"
 }

@@ -19,6 +19,7 @@ web-build/
 # env
 .env
 /.idea/
+<<<<<<< HEAD
 # .gitignore
 
 # ... baris lain
@@ -27,3 +28,5 @@ node_modules
 
 # Tambahkan ini:
 .env
+=======
+>>>>>>> 0431c3d8e46cb3a7df2be47463355da272231ded

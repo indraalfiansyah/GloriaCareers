@@ -1,50 +1,50 @@
 {
-  "expo": {
-    "scheme": "GloriaCareers",
-    "web": {
-      "bundler": "metro"
-    },
-    "name": "GloriaCareers",
-    "slug": "gloriacareers",
-    "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
-    },
-    "android": {
-      "package": "com.GloriaCareers",
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptiveIcon.png",
-        "backgroundColor": "#FFFFFF"
-      }
-    },
-    "plugins": [
-      "expo-router",
-      "expo-font",
-      [
-        "expo-updates",
-        {
-          "username": "indraalfiansyah"
-        }
-      ]
-    ],
-    "extra": {
-      "router": {
-        "origin": false
+    "expo": {
+      "scheme": "GloriaCareers",
+      "web": {
+        "bundler": "metro"
       },
-      "eas": {
-        "projectId": "e1237d3b-758b-4e55-8fde-0da70a91440a"
-      }
-    },
-    "runtimeVersion": {
-      "policy": "appVersion"
-    },
-    "updates": {
-      "enabled": true,
-      "checkAutomatically": "ON_LOAD",
-      "url": "https://u.expo.dev/e1237d3b-758b-4e55-8fde-0da70a91440a"
-    },
-    "ios": {}
+      "name": "GloriaCareers",
+      "slug": "gloriacareers",
+      "icon": "./assets/icon.png",
+      "splash": {
+        "image": "./assets/splash.png",
+        "resizeMode": "contain",
+        "backgroundColor": "#ffffff"
+      },
+      "android": {
+        "package": "com.gloria.gloriacareers",
+        "adaptiveIcon": {
+          "foregroundImage": "./assets/adaptiveIcon.png",
+          "backgroundColor": "#FFFFFF"
+        }
+      },
+      "plugins": [
+        "expo-router",
+        "expo-font",
+        [
+          "expo-updates",
+          {
+            "username": "indraalfiansyah"
+          }
+        ]
+      ],
+      "extra": {
+        "router": {
+          "origin": false
+        },
+        "eas": {
+          "projectId": "e1237d3b-758b-4e55-8fde-0da70a91440a"
+        }
+      },
+      "runtimeVersion": {
+        "policy": "appVersion"
+      },
+      "updates": {
+        "enabled": true,
+        "checkAutomatically": "ON_LOAD",
+        "url": "https://u.expo.dev/e1237d3b-758b-4e55-8fde-0da70a91440a"
+      },
+      "ios": {}
+    }
   }
-}
